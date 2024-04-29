@@ -14,7 +14,7 @@ Is a subsample of the Megadepth Dataset. We created it by sample 50 Images from 
 
 In order to use the minidepth dataset the paths to images and features must be correctly specified.
 - Images: use DATA_PATH (defined in settings.py) by default and look for folder "minidepth" in there
-- Features: a full custom path can be provided. Its EXPECTED THAT FOLDER/FILE STURCTURE IS EQUAL THAN THE ONE OF IMAGES
+- Features: a full custom path can be provided. Its EXPECTED THAT FOLDER/FILE STURCTURE IS EQUAL THAN THE ONE OF IMAGES (scene/img_name.hdf5, one h5file per gt per image)
     1. superpoint groundtruth
     2. DeepLSD groundtruth
 
